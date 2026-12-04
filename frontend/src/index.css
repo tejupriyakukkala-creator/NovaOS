@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: #f8fafc;
+    background-image:
+      linear-gradient(to right, rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+    background-size: 40px 40px;
+    color: #0f172a;
+  }
+
+  code, pre, .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+}
+
+@keyframes slow-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes reverse-spin {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+.animate-ring-slow {
+  animation: slow-spin 22s linear infinite;
+  transform-origin: center;
+}
+
+.animate-ring-reverse {
+  animation: reverse-spin 16s linear infinite;
+  transform-origin: center;
+}
+
+.os-card {
+  background-color: #ffffff;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 0.9rem;
+  box-shadow: 0 4px 16px -4px rgba(15, 23, 42, 0.06);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.os-card-mint {
+  background-color: #ecfdf5;
+  border: 1.5px solid #34d399;
+  border-radius: 0.9rem;
+  box-shadow: 0 4px 16px -4px rgba(16, 185, 129, 0.1);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.os-card-interactive:hover {
+  transform: translateY(-2px);
+  border-color: #0f172a;
+  box-shadow: 0 10px 24px -6px rgba(15, 23, 42, 0.12);
+}
+
+.os-pill-green {
+  background-color: #d1fae5;
+  color: #065f46;
+  border: 1px solid #6ee7b7;
+}
